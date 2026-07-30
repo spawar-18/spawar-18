@@ -27,7 +27,7 @@ Right now, I'm learning & building with **ML, backend systems, and full-stack ar
 - Firebase  
 
 **Tools**
-- VS Code  
+- VS Code
 - Canva
 - Figma
 - Git & GitHub  
@@ -43,7 +43,7 @@ Right now, I'm learning & building with **ML, backend systems, and full-stack ar
 ---
 
 ## 📫 Connect With Me
-- **LinkedIn:** *add your link here*  
+- **LinkedIn:** sakshi-pawar
 - **Email:** sakshipawars123@gmail.com  
 
 ---

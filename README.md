@@ -13,7 +13,7 @@ Right now, I'm learning & building with **ML, backend systems, and full-stack ar
 🔹 **SafeText** — a 24/7 women-assistance chatbot system powered by ML  
 → Connected to a live admin + patrol dashboard  
 → Real-time incident reporting, monitoring, and dispatch system  
-→ Designed for rapid help, safety, and community protection
+→ Designed for rapid help and safety
 
 ---
 

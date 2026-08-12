@@ -3,7 +3,7 @@
 I'm **Sakshi Pawar** — an IT engineering student and a keen frontend + full-stack web developer based in **Mumbai, India**.
 
 I design and build modern web apps.  
-I'm deeply curious about **cybersecurity & ethical hacking**, and I love exploring how tech, creativity, and human behaviour intersect.  
+I'm deeply curious about **cybersecurity & ethical hacking**, and I love exploring how technical, creativity, and human behaviour intersect.  
 
 Right now, I'm learning & building with **ML, backend systems, and full-stack architectures** — bringing ideas to life one project at a time.
 

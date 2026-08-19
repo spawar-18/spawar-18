@@ -15,6 +15,8 @@ Right now, I'm learning & building with **ML, backend systems, and full-stack ar
 → Real-time incident reporting, monitoring, and dispatch system  
 → Designed for rapid help and safety
 
+**TaskTracker** 
+- _A very useful and handy application made using MERN stack, a place wherein the user can view the entire schedule for the day and made it interactive to ease the user to modify tasks as per changes, if such circumstances occurs. 
 ---
 
 ## 🛠️ Tech Stack & Tools I Use

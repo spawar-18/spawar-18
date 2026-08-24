@@ -31,7 +31,6 @@ Right now, I'm learning & building with **ML, backend systems, and full-stack ar
 **Tools**
 - VS Code
 - Canva
-- Figma
 - Git & GitHub  
 
 ---

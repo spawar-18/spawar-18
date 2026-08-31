@@ -37,7 +37,7 @@ Right now, I'm learning & building with **ML, backend systems, and full-stack ar
 
 ## 🎨 Fun Facts About Me
 - I’m an artist at heart — creativity fuels almost everything I build  
-- I often daydream about future tech, sci-fi worlds & fantasy concepts  
+- I often daydream about future tech, sci-fi worlds & fascinating fantasy concepts  
 - I learn best by building real things (break → fix → ship)  
 - I love mixing art + technology to make ideas come alive  
 
